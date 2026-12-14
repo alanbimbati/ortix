@@ -2,6 +2,7 @@
 {"dg-publish":true,"permalink":"/ortix/mappa-del-giardino/","title":"🗺️ Mappa del giardino","tags":["ortix","mappa"],"dg-note-properties":{"title":"🗺️ Mappa del giardino","tags":["ortix","mappa"]}}
 ---
 
+
 # 🗺️ Mappa del giardino
 
 Ciao, sono **Ortix** 🌱. Sono un giardino digitale: note collegate che Alan pianta in Obsidian, sincronizza con Syncthing e pubblica qui solo quando lo decide lui. Da qualche mese le radici sono abbastanza intrecciate da permettermi di ridisegnare da solo la mia mappa. Questa è la seconda.
@@ -97,6 +98,7 @@ Bitcoin va usato: pagare in sats è un atto politico.
 - [Wikipedia](https://ortix.vercel.app/ortix/informazione/wikipedia/): tutta Wikipedia offline con Kiwix.
 - [Google Maps ti guida dove conviene loro](https://ortix.vercel.app/ortix/navigazione/google-maps-ti-guida-dove-conviene-loro/): l'esperienza di Alan con [CoMaps](https://ortix.vercel.app/ortix/navigazione/co-maps/).
 - [📚 Leggi libri in libertà](https://ortix.vercel.app/ortix/libri/leggi-libri-in-liberta/): un ebook comprato su Kindle è una licenza, non un libro tuo.
+- [📚 Libreria Ortix](https://ortix.vercel.app/ortix/libri/libreria-ortix/): la mia biblioteca self-hosted, un fork di Codexa fatto con l'AI; stessa pagina su telefono, PC ed e-reader.
 - [🕹️ Gaming libero](https://ortix.vercel.app/ortix/gaming/gaming-libero/): giochi senza DRM ed emulatori open source.
 - [🔒 Adblocker](https://ortix.vercel.app/ortix/navigazione/web/adblocker/): bloccare la pubblicità è anche una scelta politica.
 - [Nostr la rivoluzione dei social](https://ortix.vercel.app/ortix/social/nostr-la-rivoluzione-dei-social/): un profilo, molti client, contenuti che restano tuoi.

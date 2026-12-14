@@ -90,3 +90,7 @@ ma come segnale culturale.
 È un pungolo tecnologico (Nudge) per leggere di più.
 
 ---
+
+## 📚 Nella mia biblioteca
+
+Uso il Bionic Reading anche su [[Ortix/Libri/📚 Libreria Ortix\|📚 Libreria Ortix]], la mia versione di Codexa: si attiva con un interruttore nelle impostazioni del lettore e funziona su ogni ePub.

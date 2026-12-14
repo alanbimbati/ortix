@@ -56,6 +56,7 @@ Esistono lettori completamente **offline, leggeri e open source**:
 ## 🔗 Lo abbino con…
 
 - [[Ortix/Storage/🔄 Syncthing\|🔄 Syncthing]] → per leggere su più dispositivi  
+- [[Ortix/Libri/📚 Libreria Ortix\|📚 Libreria Ortix]] → la mia biblioteca self-hosted: stessi libri e stessa pagina su telefono, PC ed e-reader  
 - 📁 MicroSD→ per avere una biblioteca portatile  
 
 ---
