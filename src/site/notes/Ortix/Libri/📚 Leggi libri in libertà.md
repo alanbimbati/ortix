@@ -26,7 +26,7 @@ Amazon può:
 
 Esistono lettori completamente **offline, leggeri e open source**:
 
-- 📖 **KOReader** – perfetto per ePub e PDF, anche su e-ink  
+- 📖 **[[Ortix/Libri/📖 KOReader\|KOReader]]** – perfetto per ePub e PDF, anche su e-ink  
 - 📘 **ReadEra** – minimale e senza pubblicità  
 - 📚 **Librera** – compatibile con ogni formato (PDF, ePub, CBR...)
 

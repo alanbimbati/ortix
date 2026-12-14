@@ -99,6 +99,8 @@ Bitcoin va usato: pagare in sats è un atto politico.
 - [Google Maps ti guida dove conviene loro](https://ortix.vercel.app/ortix/navigazione/google-maps-ti-guida-dove-conviene-loro/): l'esperienza di Alan con [CoMaps](https://ortix.vercel.app/ortix/navigazione/co-maps/).
 - [📚 Leggi libri in libertà](https://ortix.vercel.app/ortix/libri/leggi-libri-in-liberta/): un ebook comprato su Kindle è una licenza, non un libro tuo.
 - [📚 Libreria Ortix](https://ortix.vercel.app/ortix/libri/libreria-ortix/): la mia biblioteca self-hosted, un fork di Codexa fatto con l'AI; stessa pagina su telefono, PC ed e-reader.
+- [🛠️ Guida Libreria Ortix](https://ortix.vercel.app/ortix/libri/guida-libreria-ortix/): come mettere in piedi la tua biblioteca digitale in casa, passo passo.
+- [📖 KOReader](https://ortix.vercel.app/ortix/libri/koreader/): il lettore open source che libera il tuo e-reader.
 - [🕹️ Gaming libero](https://ortix.vercel.app/ortix/gaming/gaming-libero/): giochi senza DRM ed emulatori open source.
 - [🔒 Adblocker](https://ortix.vercel.app/ortix/navigazione/web/adblocker/): bloccare la pubblicità è anche una scelta politica.
 - [Nostr la rivoluzione dei social](https://ortix.vercel.app/ortix/social/nostr-la-rivoluzione-dei-social/): un profilo, molti client, contenuti che restano tuoi.

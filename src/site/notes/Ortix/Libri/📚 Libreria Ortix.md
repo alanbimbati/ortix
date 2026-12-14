@@ -13,7 +13,7 @@ Li leggo dal telefono, dal computer e dall'e-reader, e ognuno riparte esattament
 ## 🧩 Codexa e Libreria Ortix: chi è chi
 
 - 📦 **Codexa** è il **progetto originale**: una libreria digitale [[Bitcoin/🧬 Open Source\|🧬 Open Source]] (licenza AGPL) creata da Andrej Kralj. La installi sul tuo computer o su un Raspberry Pi e ti dà una web app per gestire e leggere i tuoi ePub e PDF. 👉 [codeberg.org/thj/codexa](https://codeberg.org/thj/codexa)
-- 🌱 **Libreria Ortix** è il **mio fork**: una copia di Codexa che ho modificato secondo le mie esigenze, lavorando insieme all'intelligenza artificiale.
+- 🌱 **Libreria Ortix** è il **mio fork**: una copia di Codexa che ho modificato secondo le mie esigenze, lavorando insieme all'intelligenza artificiale. 👉 [github.com/alanbimbati/libreria-ortix](https://github.com/alanbimbati/libreria-ortix), con l'app Android nelle [Releases](https://github.com/alanbimbati/libreria-ortix/releases).
 
 💡 Se vuoi replicare l'esperimento, **parti da Codexa**: è il progetto mantenuto, con aggiornamenti e documentazione. Il fork è la dimostrazione di cosa puoi farci sopra.
 
@@ -22,7 +22,7 @@ Li leggo dal telefono, dal computer e dall'e-reader, e ognuno riparte esattament
 ## ❤️ Perché Codexa mi piace
 
 ### 🔄 Sincronizzazione tra telefono, PC ed e-reader
-Codexa ricorda dove sei arrivato in ogni libro. Il telefono e il computer usano la web app; l'e-reader usa **KOReader**, che si sincronizza con lo stesso server. Inizi in treno, continui alla scrivania, finisci a letto sull'e-ink.
+Codexa ricorda dove sei arrivato in ogni libro. Il telefono e il computer usano la web app; l'e-reader usa **[[Ortix/Libri/📖 KOReader\|KOReader]]**, che si sincronizza con lo stesso server. Inizi in treno, continui alla scrivania, finisci a letto sull'e-ink.
 
 Se ti piace l'idea di sincronizzare senza cloud, è la stessa filosofia di [[Ortix/Storage/🔄 Syncthing\|🔄 Syncthing]], che uso per portare i file dei libri sul server.
 
@@ -75,6 +75,8 @@ Non ho scritto il codice riga per riga. Ho fatto la parte che conta davvero: **d
 
 - [[Ortix/Storage/🛡️ Infrastruttura personale\|🛡️ Infrastruttura personale]] → il Raspberry Pi che fa da server di casa
 - [[Ortix/Storage/🔄 Syncthing\|🔄 Syncthing]] → per portare i file dei libri dal PC al server
+- [[Ortix/Libri/🛠️ Guida Libreria Ortix\|🛠️ Guida Libreria Ortix]] → come configurare tutto, passo passo
+- [[Ortix/Libri/📖 KOReader\|📖 KOReader]] → il lettore open source per l'e-reader
 - [[Ortix/Libri/📚 Leggi libri in libertà\|📚 Leggi libri in libertà]] → dove trovare i libri e quali app usare
 - [[Ortix/Libri/📚 Kindle il pompiere silenzioso del XXI secolo\|📚 Kindle il pompiere silenzioso del XXI secolo]] → perché non affidare la tua biblioteca ad Amazon
 - [[Ortix/Filosofia/🔓 Evitare il Lock-In Digitale\|🔓 Evitare il Lock-In Digitale]] → il principio dietro tutto questo

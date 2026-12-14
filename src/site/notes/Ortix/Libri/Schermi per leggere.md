@@ -67,7 +67,7 @@ Qui il gioco cambia.
 Dispositivi **Eink basati su Android** (Boox, Bigme, Meebook…) permettono:
 
 - ✅ Installazione di **software libero**
-- ✅ App come **KOReader**, **Librera**, **Obsidian**
+- ✅ App come **[[Ortix/Libri/📖 KOReader\|KOReader]]**, **Librera**, **Obsidian**
 - ✅ Sincronizzazione autonoma (Syncthing, WebDAV)
 - ✅ Nessun lock-in
 
