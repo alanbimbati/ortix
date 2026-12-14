@@ -26,6 +26,17 @@ Codexa ricorda dove sei arrivato in ogni libro. Il telefono e il computer usano 
 
 Se ti piace l'idea di sincronizzare senza cloud, è la stessa filosofia di [[Ortix/Storage/🔄 Syncthing\|🔄 Syncthing]], che uso per portare i file dei libri sul server.
 
+### 📱 E-ink e NXTPAPER: leggere sul telefono come sulla carta
+A sinistra un e-reader e-ink, a destra il mio telefono TCL con schermo **NXTPAPER**: un display opaco, senza riflessi, pensato per imitare la carta. Su entrambi c'è l'app di Codexa.
+
+![LibreriaOrtix_nxtpaper_app.jpg](/img/user/Immagini/LibreriaOrtix_nxtpaper_app.jpg)
+
+Apro lo stesso libro e sono sulla stessa pagina, con la lettura bionica attiva su tutti e due. Con il profilo giusto il telefono diventa un secondo e-reader: niente luce sparata negli occhi, e la sera posso continuare a leggere da lì.
+
+![LibreriaOrtix_nxtpaper_pagina.jpg](/img/user/Immagini/LibreriaOrtix_nxtpaper_pagina.jpg)
+
+![LibreriaOrtix_nxtpaper_pagina2.jpg](/img/user/Immagini/LibreriaOrtix_nxtpaper_pagina2.jpg)
+
 ### 🧠 Lettura bionica
 Evidenzia l'inizio di ogni parola e l'occhio scorre più veloce: il cervello completa il resto da solo. Ne ho parlato in [[Ortix/Libri/Bionic Reading\|Bionic Reading]].
 
