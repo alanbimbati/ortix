@@ -31,6 +31,13 @@ Poi mi sono chiesto: e chi un Tangem non ce l'ha? Da lì l'idea dell'**adesivo N
 
 ![WalletOrtix_aggiungi.png](/img/user/Immagini/WalletOrtix_aggiungi.png)
 
+### 💳 Un wallet per ogni carta o anello
+Hai due o tre carte Tangem, o una carta e un anello? Con Wallet Ortix **ognuno può avere il suo wallet, con la sua chiave**: uno per le spese, uno per i regali, uno per chi vuoi tu. Nell'app li vedi tutti insieme e ognuno si firma solo con la sua carta.
+
+Nell'app ufficiale il percorso consigliato è un altro: le carte del set diventano **copie della stessa chiave**, quindi un solo wallet. Puoi [gestire più wallet](https://tangem.com/en/blog/post/remove-add-wallet/), ma di norma ognuno è un set di carte.
+
+⚠️ Se ogni carta ha la sua chiave, **le carte non si fanno più da backup a vicenda**: serve una [[Bitcoin/Definizioni/Blockchain/🧠 Seed Phrase\|🧠 Seed Phrase]] su carta per ogni wallet. E parti da carte vuote: riscrivere una carta che ha già un wallet cancella la sua chiave per sempre.
+
 ### 🏷️ Come funziona l'adesivo
 1. L'app cifra il segreto del wallet con la tua password (scrypt + AES-256-GCM).
 2. Lo scrive sull'adesivo, lo rilegge e controlla che sia giusto.

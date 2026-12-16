@@ -22,6 +22,7 @@ Di solito si usa con la sua app. Io lo uso con [[Bitcoin/Wallet/Software Wallet/
 - **Comodissimo**: un tocco e hai firmato
 - **Niente da ricaricare o aggiornare**
 - **Più carte con la stessa chiave**, che si fanno da backup a vicenda (si configurano con l'app Tangem)
+- **Oppure un wallet diverso per ogni carta o anello**, con [[Bitcoin/Wallet/Software Wallet/🟩 Wallet Ortix\|🟩 Wallet Ortix]]: ognuno con la sua chiave. In quel caso però le carte non si fanno più da backup, e serve una [[Bitcoin/Definizioni/Blockchain/🧠 Seed Phrase\|🧠 Seed Phrase]] su carta per ogni wallet
 
 ---
 
