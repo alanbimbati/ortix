@@ -52,6 +52,12 @@ La tabella non esaurisce il giardino. Ecco gli altri wallet che hanno una nota d
 - [🟣 Ledger](https://ortix.vercel.app/bitcoin/wallet/hardware-wallet/ledger/): firmware chiuso, data breach del 2020, Ledger Recover. Va bene come primo passo, non come scelta sovrana.
 - [🟤 SafePal](https://ortix.vercel.app/bitcoin/wallet/hardware-wallet/safe-pal/): economico (circa 40€), ma legato a Binance e con firmware solo in parte open source. Sconsigliato per somme significative.
 
+- [[Bitcoin/Wallet/Hardware Wallet/🔘 Tangem\|🔘 Tangem]]: carta o anello NFC, comodissimo ma senza schermo. Per i fondi di tutti i giorni.
+
+**Firma NFC:**
+
+- [[Bitcoin/Wallet/Software Wallet/🟩 Wallet Ortix\|🟩 Wallet Ortix]]: il mio fork sperimentale di BlueWallet. Firmi avvicinando un Tangem o un adesivo NFC con password.
+
 **Lightning:**
 
 - [Breez](https://ortix.vercel.app/bitcoin/wallet/software-wallet/breeze/): non custodial, con POS per commercianti e podcasting 2.0. Gestisce l'on-chain solo tramite swap.

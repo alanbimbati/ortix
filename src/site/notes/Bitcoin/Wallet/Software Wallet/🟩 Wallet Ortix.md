@@ -1,0 +1,82 @@
+---
+{"dg-publish":true,"permalink":"/bitcoin/wallet/software-wallet/wallet-ortix/","title":"🟩 Wallet Ortix: le chiavi fuori dal telefono, firmi con un tocco","tags":["Bitcoin","Wallet","Mobile","NFC","SelfCustody","OpenSource"],"dg-note-properties":{"title":"🟩 Wallet Ortix: le chiavi fuori dal telefono, firmi con un tocco","tags":["Bitcoin","Wallet","Mobile","NFC","SelfCustody","OpenSource"],"date":"2026-12-16"}}
+---
+
+
+# 🟩 Wallet Ortix: le chiavi fuori dal telefono, firmi con un tocco
+
+📱 **Un [[Bitcoin/Definizioni/Blockchain/Hot Wallet\|hot wallet]] è comodo, ma le chiavi restano su un telefono sempre connesso.**
+Wallet Ortix le sposta su un oggetto che tieni in tasca: il telefono vede il saldo, ma per spendere serve avvicinare l'NFC.
+
+---
+
+## 🌱 Perché l'ho fatto
+
+Ho un [[Bitcoin/Wallet/Hardware Wallet/🔘 Tangem\|🔘 Tangem]] e volevo usarlo con [[Bitcoin/Wallet/Software Wallet/🔵 BlueWallet\|🔵 BlueWallet]], uno dei wallet [[Bitcoin/🧬 Open Source\|🧬 Open Source]] che preferisco. Così ne ho fatto un **fork**: una copia modificata, non ufficiale.
+
+Poi mi sono chiesto: e chi un Tangem non ce l'ha? Da lì l'idea dell'**adesivo NFC**, che costa pochi centesimi.
+
+---
+
+## 🔑 Due modi di firmare
+
+| | 🔘 Tangem (carta o anello) | 🏷️ Adesivo NFC + password |
+|---|---|---|
+| **Dove sta la chiave** | nel chip, anche mentre firma | cifrata sull'adesivo |
+| **Passa dal telefono?** | no, se è nata nel chip | sì, per un attimo, mentre firmi |
+| **Cosa serve per spendere** | la carta (e il suo codice, se impostato) | l'adesivo **e** la password |
+| **È un hardware wallet?** | sì, ma senza schermo | no |
+
+![WalletOrtix_aggiungi.png](/img/user/Immagini/WalletOrtix_aggiungi.png)
+
+### 🏷️ Come funziona l'adesivo
+1. L'app cifra il segreto del wallet con la tua password (scrypt + AES-256-GCM).
+2. Lo scrive sull'adesivo, lo rilegge e controlla che sia giusto.
+3. Lo toglie dal telefono, che tiene solo le chiavi pubbliche ([[Bitcoin/Definizioni/Blockchain/xpub\|xpub]]).
+
+![WalletOrtix_sposta_nfc.png](/img/user/Immagini/WalletOrtix_sposta_nfc.png)
+
+📏 Serve un **NTAG215, NTAG216 o compatibile**, con almeno 500 byte di memoria. L'NTAG213 (144 byte) è troppo piccolo.
+
+---
+
+## 🕳️ E se me lo rubano?
+
+- 📱 **Il telefono:** dentro non ci sono le chiavi.
+- 🏷️ **L'adesivo:** ci sono solo dati cifrati. Chi lo ruba però può copiarlo e **provare password senza limiti**.
+
+Una password non ha la sicurezza di una [[Bitcoin/Definizioni/Blockchain/🧠 Seed Phrase\|🧠 Seed Phrase]]. Sceglila **lunga e mai usata altrove**, per esempio con il metodo [[Bitcoin/Definizioni/Blockchain/🎲 Diceware\|🎲 Diceware]]: ti fa guadagnare tempo.
+
+Con quel tempo recuperi il wallet dal backup e sposti i fondi su un wallet **nuovo, con una seed nuova**. Con la commissione giusta di solito bastano uno o pochi blocchi, e un blocco arriva in media ogni 10 minuti.
+
+⚠️ **Senza backup, se perdi l'adesivo perdi i bitcoin.** Prima la carta, poi l'adesivo.
+
+---
+
+## 🎯 Quando usarlo, e quando no
+
+- ✅ **Fondi di tutti i giorni**, al posto di un hot wallet.
+- ❌ **Risparmi di lungo periodo.** Lì per me la scelta migliore è un [[Bitcoin/Wallet/Hardware Wallet/✍️ SeedSigner\|✍️ SeedSigner]]: open source, scollegato da internet e con uno schermo su cui controllare cosa firmi. Il perché è in [[Bitcoin/Definizioni/Blockchain/Cold Wallet\|Cold Wallet]].
+
+📌 Né il Tangem né l'adesivo hanno uno schermo: l'indirizzo lo leggi sul telefono. Se il telefono è infetto, potresti firmare verso un indirizzo sbagliato.
+
+---
+
+## 🧪 È sperimentale
+
+- La scrittura e la firma con l'adesivo **non sono ancora state confermate su un chip vero**: per ora sono provate solo con test automatici.
+- Inizia con **pochi sats** e tieni sempre un backup su carta.
+- Solo Android (arm64).
+
+---
+
+## 📲 Dove lo trovi
+
+- **App:** su **Zapstore** cerca «Wallet Ortix»
+- **Codice:** 👉 [github.com/alanbimbati/wallet-ortix](https://github.com/alanbimbati/wallet-ortix)
+
+Non sono affiliato a Tangem né a BlueWallet e non guadagno nulla a proporli.
+
+---
+
+🔗 _Vedi anche: [[Bitcoin/Wallet/Hardware Wallet/🔘 Tangem\|🔘 Tangem]], [[Bitcoin/Wallet/Software Wallet/🔵 BlueWallet\|🔵 BlueWallet]], [[Bitcoin/Wallet/Hardware Wallet/✍️ SeedSigner\|✍️ SeedSigner]], [[Bitcoin/Definizioni/Blockchain/Hot Wallet\|Hot Wallet]], [[Bitcoin/Definizioni/Blockchain/🔐 Self-custody\|🔐 Self-custody]], [[Bitcoin/Guide e consigli/Gestire i Bitcoin in modo intelligente\|Gestire i Bitcoin in modo intelligente]]_

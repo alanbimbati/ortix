@@ -71,4 +71,6 @@ Ti lascia spazio per crescere, imparare, e diventare un utente sempre più liber
 
 🔗 _Sito ufficiale: [bluewallet.io](https://bluewallet.io)_
 
+🟩 _Il mio fork con firma NFC: [[Bitcoin/Wallet/Software Wallet/🟩 Wallet Ortix\|🟩 Wallet Ortix]]_
+
 📎 _Vedi anche: [[Bitcoin/Wallet/Software Wallet/🕊 Phoenix Wallet\|🕊 Phoenix Wallet]], [[Bitcoin/Definizioni/Blockchain/🔐 Self-custody\|🔐 Self-custody]], [[Bitcoin/Lightning Network/⚡ Lightning Network\|⚡ Lightning Network]], [[Bitcoin/Wallet/Hardware Wallet/❄️ Coldcard\|❄️ Coldcard]]_

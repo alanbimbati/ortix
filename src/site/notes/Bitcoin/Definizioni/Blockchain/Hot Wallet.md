@@ -21,6 +21,8 @@ Le chiavi sono tue, come in un [[Bitcoin/Definizioni/Blockchain/Cold Wallet\|Col
 
 🎯 Hot wallet ≠ custodial: le chiavi restano **tue**, nessun exchange ne è padrone (vedi [[Bitcoin/Definizioni/Blockchain/🔐 Self-custody\|🔐 Self-custody]]).
 
+🏷️ Una via di mezzo è [[Bitcoin/Wallet/Software Wallet/🟩 Wallet Ortix\|🟩 Wallet Ortix]]: la comodità di un hot wallet, con le chiavi su un Tangem o su un adesivo NFC invece che sul telefono.
+
 ---
 
 🕳️ **Perché usarlo?**

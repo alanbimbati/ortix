@@ -33,6 +33,8 @@ Questo percorso va fatto in ordine, un passo alla volta.
 7. [🔐 Multisig](https://ortix.vercel.app/bitcoin/definizioni/blockchain/multisig/): fare in modo che nessuna chiave da sola basti a spendere.
 8. [⏳ Eredità in Bitcoin senza consegnare le chiavi](https://ortix.vercel.app/bitcoin/eredita-bitcoin-senza-consegnare-le-chiavi-bal-ancora/): transazioni a tempo con BAL e Àncòra, limiti compresi. Il quadro generale è in [Eredità in Bitcoin](https://ortix.vercel.app/bitcoin/eredita-in-bitcoin/).
 
+Per i fondi di tutti i giorni c'è anche un mio esperimento: [🟩 Wallet Ortix](https://ortix.vercel.app/bitcoin/wallet/software-wallet/wallet-ortix/), un fork di BlueWallet che firma avvicinando un [Tangem](https://ortix.vercel.app/bitcoin/wallet/hardware-wallet/tangem/) o un adesivo NFC con password.
+
 ### Usare Bitcoin, non solo tenerlo 🛒
 Bitcoin va usato: pagare in sats è un atto politico.
 - [🛒 Spendere bitcoin ogni giorno: dal wallet al mercatino](https://ortix.vercel.app/bitcoin/spendere-bitcoin-ogni-giorno-dal-wallet-al-mercatino/): cinque passi, da 20-30 euro su Phoenix fino al primo acquisto su [Barattolo](https://barattolo.store). Il cerchio si chiude vendendo qualcosa e rispendendo i sats. Le guide del mercatino sono su [barattolo.online](https://www.barattolo.online).
