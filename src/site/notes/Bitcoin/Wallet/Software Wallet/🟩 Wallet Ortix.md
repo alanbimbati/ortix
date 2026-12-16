@@ -8,6 +8,8 @@
 📱 **Un [[Bitcoin/Definizioni/Blockchain/Hot Wallet\|hot wallet]] è comodo, ma le chiavi restano su un telefono sempre connesso.**
 Wallet Ortix le sposta su un oggetto che tieni in tasca: il telefono vede il saldo, ma per spendere serve avvicinare l'NFC.
 
+🌱 **È ottimo se stai mettendo da parte i tuoi primi sats:** con un adesivo da pochi centesimi parti già un gradino sopra un hot wallet.
+
 ---
 
 ## 🌱 Perché l'ho fatto
@@ -45,7 +47,7 @@ Poi mi sono chiesto: e chi un Tangem non ce l'ha? Da lì l'idea dell'**adesivo N
 - 📱 **Il telefono:** dentro non ci sono le chiavi.
 - 🏷️ **L'adesivo:** ci sono solo dati cifrati. Chi lo ruba però può copiarlo e **provare password senza limiti**.
 
-Una password non ha la sicurezza di una [[Bitcoin/Definizioni/Blockchain/🧠 Seed Phrase\|🧠 Seed Phrase]]. Sceglila **lunga e mai usata altrove**, per esempio con il metodo [[Bitcoin/Definizioni/Blockchain/🎲 Diceware\|🎲 Diceware]]: ti fa guadagnare tempo.
+Una password non ha la sicurezza di una [[Bitcoin/Definizioni/Blockchain/🧠 Seed Phrase\|🧠 Seed Phrase]]. Sceglila **lunga e mai usata altrove** (il metodo Diceware, con i dadi, va benissimo): ti fa guadagnare tempo.
 
 Con quel tempo recuperi il wallet dal backup e sposti i fondi su un wallet **nuovo, con una seed nuova**. Con la commissione giusta di solito bastano uno o pochi blocchi, e un blocco arriva in media ogni 10 minuti.
 
@@ -55,6 +57,7 @@ Con quel tempo recuperi il wallet dal backup e sposti i fondi su un wallet **nuo
 
 ## 🎯 Quando usarlo, e quando no
 
+- ✅ **I tuoi primi sats**, quando un hardware wallet ti sembra ancora troppo.
 - ✅ **Fondi di tutti i giorni**, al posto di un hot wallet.
 - ❌ **Risparmi di lungo periodo.** Lì per me la scelta migliore è un [[Bitcoin/Wallet/Hardware Wallet/✍️ SeedSigner\|✍️ SeedSigner]]: open source, scollegato da internet e con uno schermo su cui controllare cosa firmi. Il perché è in [[Bitcoin/Definizioni/Blockchain/Cold Wallet\|Cold Wallet]].
 
@@ -64,7 +67,8 @@ Con quel tempo recuperi il wallet dal backup e sposti i fondi su un wallet **nuo
 
 ## 🧪 È sperimentale
 
-- La scrittura e la firma con l'adesivo **non sono ancora state confermate su un chip vero**: per ora sono provate solo con test automatici.
+- **Con il Tangem** ho provato io a inviare: senza avvicinare l'NFC, i sats non partono.
+- **Con l'adesivo** la scrittura e la firma **non sono ancora state confermate su un chip vero**: per ora sono provate solo con test automatici.
 - Inizia con **pochi sats** e tieni sempre un backup su carta.
 - Solo Android (arm64).
 
