@@ -58,7 +58,7 @@ Invio, invio a più indirizzi, scelta delle monete, accelerare o annullare una t
 
 Quasi tutti i wallet Lightning "facili" tengono i tuoi sats su un loro server: comodi, ma è una banca ([[Bitcoin/Wallet/Software Wallet/🟠 Wallet of Satoshi\|🟠 Wallet of Satoshi]] ne è l'esempio più famoso). Wallet Ortix fa girare dentro l'app un **nodo vero** (LND), con le chiavi solo sul telefono.
 
-- 🔓 **Apri i tuoi canali**, privati, verso un nodo suggerito come [[Ortix/Social/Nostr/🏺 Barattolo\|🏺 Barattolo]] o verso uno a tua scelta. Nessun intermediario che prende una percentuale su ogni pagamento.
+- 🔓 **Apri i tuoi canali**, privati, verso un nodo suggerito come Barattolo o verso uno a tua scelta. Nessun intermediario che prende una percentuale su ogni pagamento.
 - 🧅 **[[Ortix/Navigazione/Web/Tor\|Tor]] sempre acceso** accanto al nodo: i nodi `.onion` funzionano subito, e un interruttore manda tutto il traffico del nodo dentro Tor.
 - ➕ **Canale più grande?** Ne apri un secondo verso lo stesso nodo: i pagamenti grandi si dividono su tutti e due.
 
