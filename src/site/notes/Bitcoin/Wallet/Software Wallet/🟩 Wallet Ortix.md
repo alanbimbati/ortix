@@ -1,14 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/bitcoin/wallet/software-wallet/wallet-ortix/","title":"🟩 Wallet Ortix: le chiavi fuori dal telefono, firmi con un tocco","tags":["Bitcoin","Wallet","Mobile","NFC","SelfCustody","OpenSource"],"dg-note-properties":{"title":"🟩 Wallet Ortix: le chiavi fuori dal telefono, firmi con un tocco","tags":["Bitcoin","Wallet","Mobile","NFC","SelfCustody","OpenSource"],"date":"2026-12-16"}}
+{"dg-publish":true,"permalink":"/bitcoin/wallet/software-wallet/wallet-ortix/","title":"🟩 Wallet Ortix: firmi con un tocco, e un nodo Lightning tutto tuo","tags":["Bitcoin","Wallet","Mobile","NFC","SelfCustody","OpenSource","Lightning"],"dg-note-properties":{"title":"🟩 Wallet Ortix: firmi con un tocco, e un nodo Lightning tutto tuo","tags":["Bitcoin","Wallet","Mobile","NFC","SelfCustody","OpenSource","Lightning"],"date":"2026-12-16"}}
 ---
 
 
-# 🟩 Wallet Ortix: le chiavi fuori dal telefono, firmi con un tocco
+# 🟩 Wallet Ortix: firmi con un tocco, e un nodo Lightning tutto tuo
 
 📱 **Un [[Bitcoin/Definizioni/Blockchain/Hot Wallet\|hot wallet]] è comodo, ma le chiavi restano su un telefono sempre connesso.**
 Wallet Ortix le sposta su un oggetto che tieni in tasca: il telefono vede il saldo, ma per spendere serve avvicinare l'NFC.
 
 🌱 **È ottimo se stai mettendo da parte i tuoi primi sats:** con un adesivo da pochi centesimi parti già un gradino sopra un hot wallet.
+
+⚡ **E da questa settimana c'è anche Lightning:** non un conto presso qualcuno, ma un nodo vero che gira dentro l'app.
 
 ---
 
@@ -47,6 +49,31 @@ Nell'app ufficiale il percorso consigliato è un altro: le carte del set diventa
 
 📏 Serve un **NTAG215, NTAG216 o compatibile**, con almeno 500 byte di memoria. L'NTAG213 (144 byte) è troppo piccolo.
 
+### 🧰 Tutto quello che fa un hot wallet, ma firmi col tocco
+Invio, invio a più indirizzi, scelta delle monete, accelerare o annullare una transazione (RBF e CPFP), firmare messaggi e PSBT, payjoin. Il telefono prepara tutto, la firma arriva solo quando avvicini la carta o l'adesivo.
+
+---
+
+## ⚡ Un nodo Lightning sul telefono
+
+Quasi tutti i wallet Lightning "facili" tengono i tuoi sats su un loro server: comodi, ma è una banca ([[Bitcoin/Wallet/Software Wallet/🟠 Wallet of Satoshi\|🟠 Wallet of Satoshi]] ne è l'esempio più famoso). Wallet Ortix fa girare dentro l'app un **nodo vero** (LND), con le chiavi solo sul telefono.
+
+- 🔓 **Apri i tuoi canali**, privati, verso un nodo suggerito come [[Ortix/Social/Nostr/🏺 Barattolo\|🏺 Barattolo]] o verso uno a tua scelta. Nessun intermediario che prende una percentuale su ogni pagamento.
+- 🧅 **[[Ortix/Navigazione/Web/Tor\|Tor]] sempre acceso** accanto al nodo: i nodi `.onion` funzionano subito, e un interruttore manda tutto il traffico del nodo dentro Tor.
+- ➕ **Canale più grande?** Ne apri un secondo verso lo stesso nodo: i pagamenti grandi si dividono su tutti e due.
+
+⚠️ **Il nodo vive solo mentre l'app è aperta:** aprila almeno una volta a settimana. E **un nodo sta su un telefono solo**: mai le stesse 24 parole su due telefoni, altrimenti uno dei due può usare uno stato vecchio dei canali e il nodo dall'altra parte si prende tutto il canale come penalità.
+
+### 💾 Il backup dei canali
+Le 24 parole recuperano i bitcoin on-chain. Per i soldi nei canali serve anche un **file di backup**, che dice quali canali hai e con chi. È cifrato con le tue 24 parole, quindi da solo non vale niente per un ladro.
+
+L'app lo scrive da sola ogni volta che un canale si apre o si chiude:
+- 📂 **in una cartella del telefono a tua scelta.** Se è una cartella di [[Ortix/Storage/🔄 Syncthing\|🔄 Syncthing]], il backup arriva da solo sul PC o su un vecchio telefono, senza nessun cloud: è lo schema del [[Ortix/Storage/🛡️ Backup sovrano con 3 dispositivi e Syncthing\|🛡️ Backup sovrano con 3 dispositivi e Syncthing]];
+- ☁️ **su Google Drive o Nextcloud**, se preferisci, scegliendo il file una volta sola;
+- ✉️ **ogni giorno in un tuo canale Telegram**, anche ad app chiusa.
+
+Su un telefono nuovo: 24 parole, aspetti che il nodo sia online, poi ripristini dal file. Il ripristino non resuscita i canali: chiede agli altri nodi di chiuderli, e i sats tornano on-chain.
+
 ---
 
 ## 🕳️ E se me lo rubano?
@@ -76,6 +103,7 @@ Con quel tempo recuperi il wallet dal backup e sposti i fondi su un wallet **nuo
 
 - **Con il Tangem** ho provato io a inviare: senza avvicinare l'NFC, i sats non partono.
 - **Con l'adesivo** la scrittura e la firma **non sono ancora state confermate su un chip vero**: per ora sono provate solo con test automatici.
+- **Il nodo Lightning** l'ho provato su una rete di test e con un canale vero verso Barattolo, ma è giovane: anche qui, pochi sats.
 - Inizia con **pochi sats** e tieni sempre un backup su carta.
 - Solo Android (arm64).
 
@@ -83,8 +111,9 @@ Con quel tempo recuperi il wallet dal backup e sposti i fondi su un wallet **nuo
 
 ## 📲 Dove lo trovi
 
-- **App:** su **Zapstore** cerca «Wallet Ortix»
+- **App:** 👉 [Wallet Ortix su Zapstore](https://zapstore.dev/apps/dev.ortix.wallet), lo store open source basato su [[Bitcoin/📡 Nostr\|📡 Nostr]]. Si aggiorna da lì.
 - **Codice:** 👉 [github.com/alanbimbati/wallet-ortix](https://github.com/alanbimbati/wallet-ortix)
+
 
 Non sono affiliato a Tangem né a BlueWallet e non guadagno nulla a proporli.
 
