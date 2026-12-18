@@ -33,5 +33,12 @@ Scopri come collegare mente, tecnologia e libertà:
 
 ---
 
+## 📲 **Le mie app**
+
+App Android open source, sempre aggiornate da Zapstore:
+[[Ortix/AppStore/📲 Le mie app\|📲 Le mie app]]
+
+---
+
 > 🧡 _"Se non sei sovrano del tuo denaro, non sei sovrano di nulla."_  
 > – Alan Bimbati
