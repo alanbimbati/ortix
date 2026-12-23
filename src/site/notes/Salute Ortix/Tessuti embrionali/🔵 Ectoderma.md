@@ -21,51 +21,38 @@ Epidermide e sistema nervoso hanno un’origine comune. Ma questo **non permette
 
 ---
 
-## 🗂️ Le schede, tessuto per tessuto
+## 🗂️ Organi e tessuti
 
 L’elenco segue l’indice di Hamer, non l’embriologia.
 
-| Scheda | Tema secondo Hamer |
+| Organo | Tessuti |
 |---|---|
-| [[Salute Ortix/Tessuti embrionali/🖐️ Pelle · Epidermide\|🖐️ Pelle · Epidermide]] | Separazione |
-| [[Salute Ortix/Tessuti embrionali/🖐️ Pelle · Vitiligine\|🖐️ Pelle · Vitiligine]] | Separazione |
-| [[Salute Ortix/Tessuti embrionali/💇 Capelli e peli · Cuoio capelluto\|💇 Capelli e peli · Cuoio capelluto]] | Separazione |
-| [[Salute Ortix/Tessuti embrionali/🤱 Mammella · Dotti galattofori\|🤱 Mammella · Dotti galattofori]] | Separazione |
-| [[Salute Ortix/Tessuti embrionali/👁️ Occhi · Retina\|👁️ Occhi · Retina]] | Spavento e paura |
-| [[Salute Ortix/Tessuti embrionali/👁️ Occhi · Corpo vitreo\|👁️ Occhi · Corpo vitreo]] | Spavento e paura |
-| [[Salute Ortix/Tessuti embrionali/👁️ Occhi · Cristallino\|👁️ Occhi · Cristallino]] | Separazione |
-| [[Salute Ortix/Tessuti embrionali/👁️ Occhi · Cornea\|👁️ Occhi · Cornea]] | Separazione |
-| [[Salute Ortix/Tessuti embrionali/👁️ Occhi · Palpebre e congiuntiva\|👁️ Occhi · Palpebre e congiuntiva]] | Separazione |
-| [[Salute Ortix/Tessuti embrionali/👁️ Occhi · Dotti lacrimali\|👁️ Occhi · Dotti lacrimali]] | Rifiuto e divieto |
-| [[Salute Ortix/Tessuti embrionali/👂 Orecchie · Orecchio interno (udito)\|👂 Orecchie · Orecchio interno (udito)]] | Rifiuto e divieto |
-| [[Salute Ortix/Tessuti embrionali/👃 Naso e seni · Mucosa nasale\|👃 Naso e seni · Mucosa nasale]] | Rifiuto e divieto |
-| [[Salute Ortix/Tessuti embrionali/👃 Naso e seni · Seni paranasali\|👃 Naso e seni · Seni paranasali]] | Rifiuto e divieto |
-| [[Salute Ortix/Tessuti embrionali/👃 Naso e seni · Olfatto\|👃 Naso e seni · Olfatto]] | Rifiuto e divieto |
-| [[Salute Ortix/Tessuti embrionali/👄 Bocca e gola · Mucosa orale e lingua\|👄 Bocca e gola · Mucosa orale e lingua]] | Rifiuto e divieto |
-| [[Salute Ortix/Tessuti embrionali/💧 Ghiandole salivari · Dotti escretori\|💧 Ghiandole salivari · Dotti escretori]] | Rifiuto e divieto |
-| [[Salute Ortix/Tessuti embrionali/🦷 Denti · Smalto\|🦷 Denti · Smalto]] | Rifiuto e divieto |
-| [[Salute Ortix/Tessuti embrionali/🗣️ Laringe · Mucosa laringea e corde vocali\|🗣️ Laringe · Mucosa laringea e corde vocali]] | Spavento e paura |
-| [[Salute Ortix/Tessuti embrionali/🦋 Tiroide e paratiroidi · Dotti escretori della tiroide\|🦋 Tiroide e paratiroidi · Dotti escretori della tiroide]] | Impotenza e blocco |
-| [[Salute Ortix/Tessuti embrionali/🌬️ Bronchi · Mucosa bronchiale\|🌬️ Bronchi · Mucosa bronchiale]] | Territorio |
-| [[Salute Ortix/Tessuti embrionali/🫀 Cuore · Arterie coronarie\|🫀 Cuore · Arterie coronarie]] | Territorio |
-| [[Salute Ortix/Tessuti embrionali/🫀 Cuore · Vene coronarie\|🫀 Cuore · Vene coronarie]] | Frustrazione sessuale |
-| [[Salute Ortix/Tessuti embrionali/🥄 Esofago · Due terzi superiori\|🥄 Esofago · Due terzi superiori]] | Rifiuto e divieto |
-| [[Salute Ortix/Tessuti embrionali/🍽️ Stomaco · Piccola curvatura, piloro e bulbo duodenale\|🍽️ Stomaco · Piccola curvatura, piloro e bulbo duodenale]] | Territorio |
-| [[Salute Ortix/Tessuti embrionali/🟢 Vie biliari e cistifellea · Dotti biliari intra ed extraepatici\|🟢 Vie biliari e cistifellea · Dotti biliari intra ed extraepatici]] | Territorio |
-| [[Salute Ortix/Tessuti embrionali/🍬 Pancreas · Dotti pancreatici\|🍬 Pancreas · Dotti pancreatici]] | Territorio |
-| [[Salute Ortix/Tessuti embrionali/🍬 Pancreas · Cellule alfa (glucagone)\|🍬 Pancreas · Cellule alfa (glucagone)]] | Spavento e paura |
-| [[Salute Ortix/Tessuti embrionali/🍬 Pancreas · Cellule beta (insulina)\|🍬 Pancreas · Cellule beta (insulina)]] | Spavento e paura |
-| [[Salute Ortix/Tessuti embrionali/🚽 Retto · Mucosa rettale\|🚽 Retto · Mucosa rettale]] | Identità e direzione |
-| [[Salute Ortix/Tessuti embrionali/🫘 Reni · Calici renali\|🫘 Reni · Calici renali]] | Territorio |
-| [[Salute Ortix/Tessuti embrionali/🔋 Surreni · Midollare\|🔋 Surreni · Midollare]] | Spavento e paura |
-| [[Salute Ortix/Tessuti embrionali/🚰 Vescica e vie urinarie · Mucosa della vescica\|🚰 Vescica e vie urinarie · Mucosa della vescica]] | Territorio |
-| [[Salute Ortix/Tessuti embrionali/🚰 Vescica e vie urinarie · Ureteri\|🚰 Vescica e vie urinarie · Ureteri]] | Territorio |
-| [[Salute Ortix/Tessuti embrionali/🚰 Vescica e vie urinarie · Uretra\|🚰 Vescica e vie urinarie · Uretra]] | Territorio |
-| [[Salute Ortix/Tessuti embrionali/🌷 Vagina · Mucosa vaginale\|🌷 Vagina · Mucosa vaginale]] | Frustrazione sessuale |
-| [[Salute Ortix/Tessuti embrionali/🦴 Ossa · Periostio (sensibilità)\|🦴 Ossa · Periostio (sensibilità)]] | Separazione |
-| [[Salute Ortix/Tessuti embrionali/💪 Muscoli · Innervazione motoria\|💪 Muscoli · Innervazione motoria]] | Impotenza e blocco |
-| [[Salute Ortix/Tessuti embrionali/🧠 Cervello · Talamo\|🧠 Cervello · Talamo]] | Impotenza e blocco |
-| [[Salute Ortix/Tessuti embrionali/⚡ Nervi periferici · Neurofibroma (glioma periferico)\|⚡ Nervi periferici · Neurofibroma (glioma periferico)]] | Separazione |
+| [[Salute Ortix/🧴 Pelle e seno/🖐️ Pelle\|🖐️ Pelle]] | [[Salute Ortix/🧴 Pelle e seno/🖐️ Pelle#🔵 Epidermide\|Epidermide]] · [[Salute Ortix/🧴 Pelle e seno/🖐️ Pelle#🔵 Vitiligine\|Vitiligine]] |
+| [[Salute Ortix/🧴 Pelle e seno/💇 Capelli e peli\|💇 Capelli e peli]] | [[Salute Ortix/🧴 Pelle e seno/💇 Capelli e peli#🔵 Cuoio capelluto\|Cuoio capelluto]] |
+| [[Salute Ortix/🧴 Pelle e seno/🤱 Mammella\|🤱 Mammella]] | [[Salute Ortix/🧴 Pelle e seno/🤱 Mammella#🔵 Dotti galattofori\|Dotti galattofori]] |
+| [[Salute Ortix/🧠 Sistema nervoso e sensi/🧠 Cervello\|🧠 Cervello]] | [[Salute Ortix/🧠 Sistema nervoso e sensi/🧠 Cervello#🔵 Talamo\|Talamo]] |
+| [[Salute Ortix/🧠 Sistema nervoso e sensi/⚡ Nervi periferici\|⚡ Nervi periferici]] | [[Salute Ortix/🧠 Sistema nervoso e sensi/⚡ Nervi periferici#🔵 Neurofibroma (glioma periferico)\|Neurofibroma (glioma periferico)]] |
+| [[Salute Ortix/🧠 Sistema nervoso e sensi/👁️ Occhi\|👁️ Occhi]] | [[Salute Ortix/🧠 Sistema nervoso e sensi/👁️ Occhi#🔵 Retina\|Retina]] · [[Salute Ortix/🧠 Sistema nervoso e sensi/👁️ Occhi#🔵 Corpo vitreo\|Corpo vitreo]] · [[Salute Ortix/🧠 Sistema nervoso e sensi/👁️ Occhi#🔵 Cristallino\|Cristallino]] · [[Salute Ortix/🧠 Sistema nervoso e sensi/👁️ Occhi#🔵 Cornea\|Cornea]] · [[Salute Ortix/🧠 Sistema nervoso e sensi/👁️ Occhi#🔵 Palpebre e congiuntiva\|Palpebre e congiuntiva]] · [[Salute Ortix/🧠 Sistema nervoso e sensi/👁️ Occhi#🔵 Dotti lacrimali\|Dotti lacrimali]] |
+| [[Salute Ortix/🧠 Sistema nervoso e sensi/👂 Orecchie\|👂 Orecchie]] | [[Salute Ortix/🧠 Sistema nervoso e sensi/👂 Orecchie#🔵 Orecchio interno (udito)\|Orecchio interno (udito)]] |
+| [[Salute Ortix/🦷 Bocca e denti/👄 Bocca e gola\|👄 Bocca e gola]] | [[Salute Ortix/🦷 Bocca e denti/👄 Bocca e gola#🔵 Mucosa orale e lingua\|Mucosa orale e lingua]] |
+| [[Salute Ortix/🦷 Bocca e denti/🦷 Denti\|🦷 Denti]] | [[Salute Ortix/🦷 Bocca e denti/🦷 Denti#🔵 Smalto\|Smalto]] |
+| [[Salute Ortix/🦷 Bocca e denti/💧 Ghiandole salivari\|💧 Ghiandole salivari]] | [[Salute Ortix/🦷 Bocca e denti/💧 Ghiandole salivari#🔵 Dotti escretori\|Dotti escretori]] |
+| [[Salute Ortix/🫁 Respiratorio/👃 Naso e seni\|👃 Naso e seni]] | [[Salute Ortix/🫁 Respiratorio/👃 Naso e seni#🔵 Mucosa nasale\|Mucosa nasale]] · [[Salute Ortix/🫁 Respiratorio/👃 Naso e seni#🔵 Seni paranasali\|Seni paranasali]] · [[Salute Ortix/🫁 Respiratorio/👃 Naso e seni#🔵 Olfatto\|Olfatto]] |
+| [[Salute Ortix/🫁 Respiratorio/🗣️ Laringe\|🗣️ Laringe]] | [[Salute Ortix/🫁 Respiratorio/🗣️ Laringe#🔵 Mucosa laringea e corde vocali\|Mucosa laringea e corde vocali]] |
+| [[Salute Ortix/🫁 Respiratorio/🌬️ Bronchi\|🌬️ Bronchi]] | [[Salute Ortix/🫁 Respiratorio/🌬️ Bronchi#🔵 Mucosa bronchiale\|Mucosa bronchiale]] |
+| [[Salute Ortix/🫀 Cuore e circolazione/🫀 Cuore\|🫀 Cuore]] | [[Salute Ortix/🫀 Cuore e circolazione/🫀 Cuore#🔵 Arterie coronarie\|Arterie coronarie]] · [[Salute Ortix/🫀 Cuore e circolazione/🫀 Cuore#🔵 Vene coronarie\|Vene coronarie]] |
+| [[Salute Ortix/🍽️ Digerente/🥄 Esofago\|🥄 Esofago]] | [[Salute Ortix/🍽️ Digerente/🥄 Esofago#🔵 Due terzi superiori\|Due terzi superiori]] |
+| [[Salute Ortix/🍽️ Digerente/🍽️ Stomaco\|🍽️ Stomaco]] | [[Salute Ortix/🍽️ Digerente/🍽️ Stomaco#🔵 Piccola curvatura, piloro e bulbo duodenale\|Piccola curvatura, piloro e bulbo duodenale]] |
+| [[Salute Ortix/🍽️ Digerente/🟢 Vie biliari e cistifellea\|🟢 Vie biliari e cistifellea]] | [[Salute Ortix/🍽️ Digerente/🟢 Vie biliari e cistifellea#🔵 Dotti biliari intra ed extraepatici\|Dotti biliari intra ed extraepatici]] |
+| [[Salute Ortix/🍽️ Digerente/🍬 Pancreas\|🍬 Pancreas]] | [[Salute Ortix/🍽️ Digerente/🍬 Pancreas#🔵 Dotti pancreatici\|Dotti pancreatici]] · [[Salute Ortix/🍽️ Digerente/🍬 Pancreas#🔵 Cellule alfa (glucagone)\|Cellule alfa (glucagone)]] · [[Salute Ortix/🍽️ Digerente/🍬 Pancreas#🔵 Cellule beta (insulina)\|Cellule beta (insulina)]] |
+| [[Salute Ortix/🍽️ Digerente/🚽 Retto\|🚽 Retto]] | [[Salute Ortix/🍽️ Digerente/🚽 Retto#🔵 Mucosa rettale\|Mucosa rettale]] |
+| [[Salute Ortix/🎛️ Ghiandole e ormoni/🦋 Tiroide e paratiroidi\|🦋 Tiroide e paratiroidi]] | [[Salute Ortix/🎛️ Ghiandole e ormoni/🦋 Tiroide e paratiroidi#🔵 Dotti escretori della tiroide\|Dotti escretori della tiroide]] |
+| [[Salute Ortix/🎛️ Ghiandole e ormoni/🔋 Surreni\|🔋 Surreni]] | [[Salute Ortix/🎛️ Ghiandole e ormoni/🔋 Surreni#🔵 Midollare\|Midollare]] |
+| [[Salute Ortix/💧 Reni e vie urinarie/🫘 Reni\|🫘 Reni]] | [[Salute Ortix/💧 Reni e vie urinarie/🫘 Reni#🔵 Calici renali\|Calici renali]] |
+| [[Salute Ortix/💧 Reni e vie urinarie/🚰 Vescica e vie urinarie\|🚰 Vescica e vie urinarie]] | [[Salute Ortix/💧 Reni e vie urinarie/🚰 Vescica e vie urinarie#🔵 Mucosa della vescica\|Mucosa della vescica]] · [[Salute Ortix/💧 Reni e vie urinarie/🚰 Vescica e vie urinarie#🔵 Ureteri\|Ureteri]] · [[Salute Ortix/💧 Reni e vie urinarie/🚰 Vescica e vie urinarie#🔵 Uretra\|Uretra]] |
+| [[Salute Ortix/🌸 Apparato riproduttivo/🌷 Vagina\|🌷 Vagina]] | [[Salute Ortix/🌸 Apparato riproduttivo/🌷 Vagina#🔵 Mucosa vaginale\|Mucosa vaginale]] |
+| [[Salute Ortix/🦴 Ossa e muscoli/🦴 Ossa\|🦴 Ossa]] | [[Salute Ortix/🦴 Ossa e muscoli/🦴 Ossa#🔵 Periostio (sensibilità)\|Periostio (sensibilità)]] |
+| [[Salute Ortix/🦴 Ossa e muscoli/💪 Muscoli\|💪 Muscoli]] | [[Salute Ortix/🦴 Ossa e muscoli/💪 Muscoli#🔵 Innervazione motoria\|Innervazione motoria]] |
 
 ---
 
@@ -76,4 +63,4 @@ L’elenco segue l’indice di Hamer, non l’embriologia.
 
 ---
 
-🔗 _Vedi anche: [[Salute Ortix/🌿 Salute Ortix\|🌿 Salute Ortix]], [[Salute Ortix/Tessuti embrionali/🟡 Endoderma\|🟡 Endoderma]], [[Salute Ortix/Tessuti embrionali/🔴 Mesoderma\|🔴 Mesoderma]]_
+🔗 _Vedi anche: [[Salute Ortix/🌿 Salute Ortix\|🌿 Salute Ortix]], [[Salute Ortix/🧭 Indice degli organi\|🧭 Indice degli organi]], [[Salute Ortix/Tessuti embrionali/🟡 Endoderma\|🟡 Endoderma]], [[Salute Ortix/Tessuti embrionali/🔴 Mesoderma\|🔴 Mesoderma]]_

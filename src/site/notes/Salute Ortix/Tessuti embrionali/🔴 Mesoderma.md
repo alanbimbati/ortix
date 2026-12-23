@@ -24,43 +24,37 @@ Sono due categorie dell’autore, riferite allo stesso foglietto. L’embriologi
 
 ---
 
-## 🗂️ Le schede, tessuto per tessuto
+## 🗂️ Organi e tessuti
 
 L’elenco segue l’indice di Hamer, non l’embriologia.
 
 ### Mesoderma antico
 
-| Scheda | Tema secondo Hamer |
+| Organo | Tessuti |
 |---|---|
-| [[Salute Ortix/Tessuti embrionali/🖐️ Pelle · Derma, melanoma\|🖐️ Pelle · Derma, melanoma]] | Attacco e deturpazione |
-| [[Salute Ortix/Tessuti embrionali/🖐️ Pelle · Derma, melanoma a cintura (zona)\|🖐️ Pelle · Derma, melanoma a cintura (zona)]] | Attacco e deturpazione |
-| [[Salute Ortix/Tessuti embrionali/🖐️ Pelle · Acne\|🖐️ Pelle · Acne]] | Attacco e deturpazione |
-| [[Salute Ortix/Tessuti embrionali/🤱 Mammella · Ghiandola mammaria\|🤱 Mammella · Ghiandola mammaria]] | Preoccupazione per il nido |
-| [[Salute Ortix/Tessuti embrionali/🫁 Polmoni · Pleura\|🫁 Polmoni · Pleura]] | Attacco e deturpazione |
-| [[Salute Ortix/Tessuti embrionali/🫀 Cuore · Pericardio\|🫀 Cuore · Pericardio]] | Attacco e deturpazione |
-| [[Salute Ortix/Tessuti embrionali/🧣 Peritoneo e omento · Peritoneo\|🧣 Peritoneo e omento · Peritoneo]] | Attacco e deturpazione |
+| [[Salute Ortix/🧴 Pelle e seno/🖐️ Pelle\|🖐️ Pelle]] | [[Salute Ortix/🧴 Pelle e seno/🖐️ Pelle#🔴 Derma, melanoma\|Derma, melanoma]] · [[Salute Ortix/🧴 Pelle e seno/🖐️ Pelle#🔴 Derma, melanoma a cintura (zona)\|Derma, melanoma a cintura (zona)]] · [[Salute Ortix/🧴 Pelle e seno/🖐️ Pelle#🔴 Acne\|Acne]] |
+| [[Salute Ortix/🧴 Pelle e seno/🤱 Mammella\|🤱 Mammella]] | [[Salute Ortix/🧴 Pelle e seno/🤱 Mammella#🔴 Ghiandola mammaria\|Ghiandola mammaria]] |
+| [[Salute Ortix/🫁 Respiratorio/🫁 Polmoni\|🫁 Polmoni]] | [[Salute Ortix/🫁 Respiratorio/🫁 Polmoni#🔴 Pleura\|Pleura]] |
+| [[Salute Ortix/🫀 Cuore e circolazione/🫀 Cuore\|🫀 Cuore]] | [[Salute Ortix/🫀 Cuore e circolazione/🫀 Cuore#🔴 Pericardio\|Pericardio]] |
+| [[Salute Ortix/🍽️ Digerente/🧣 Peritoneo e omento\|🧣 Peritoneo e omento]] | [[Salute Ortix/🍽️ Digerente/🧣 Peritoneo e omento#🔴 Peritoneo\|Peritoneo]] |
 
 ### Mesoderma recente
 
-| Scheda | Tema secondo Hamer |
+| Organo | Tessuti |
 |---|---|
-| [[Salute Ortix/Tessuti embrionali/🧵 Grasso e connettivo · Tessuto connettivo\|🧵 Grasso e connettivo · Tessuto connettivo]] | Autosvalutazione |
-| [[Salute Ortix/Tessuti embrionali/🧵 Grasso e connettivo · Tessuto adiposo\|🧵 Grasso e connettivo · Tessuto adiposo]] | Autosvalutazione |
-| [[Salute Ortix/Tessuti embrionali/🦷 Denti · Dentina\|🦷 Denti · Dentina]] | Autosvalutazione |
-| [[Salute Ortix/Tessuti embrionali/🩸 Arterie e vene · Pareti arteriose\|🩸 Arterie e vene · Pareti arteriose]] | Autosvalutazione |
-| [[Salute Ortix/Tessuti embrionali/🩸 Arterie e vene · Vene\|🩸 Arterie e vene · Vene]] | Autosvalutazione |
-| [[Salute Ortix/Tessuti embrionali/🛡️ Linfonodi e vasi linfatici · Linfonodi\|🛡️ Linfonodi e vasi linfatici · Linfonodi]] | Autosvalutazione |
-| [[Salute Ortix/Tessuti embrionali/🛡️ Linfonodi e vasi linfatici · Vasi linfatici\|🛡️ Linfonodi e vasi linfatici · Vasi linfatici]] | Autosvalutazione |
-| [[Salute Ortix/Tessuti embrionali/🧽 Milza\|🧽 Milza]] | Autosvalutazione |
-| [[Salute Ortix/Tessuti embrionali/🫘 Reni · Parenchima renale\|🫘 Reni · Parenchima renale]] | Acqua e liquidi |
-| [[Salute Ortix/Tessuti embrionali/🔋 Surreni · Corticale\|🔋 Surreni · Corticale]] | Identità e direzione |
-| [[Salute Ortix/Tessuti embrionali/🌸 Utero e tube · Muscolatura del collo dell'utero\|🌸 Utero e tube · Muscolatura del collo dell'utero]] | Autosvalutazione |
-| [[Salute Ortix/Tessuti embrionali/🥚 Ovaie · Tessuto interstiziale\|🥚 Ovaie · Tessuto interstiziale]] | Perdita |
-| [[Salute Ortix/Tessuti embrionali/🌱 Testicoli · Tessuto interstiziale\|🌱 Testicoli · Tessuto interstiziale]] | Perdita |
-| [[Salute Ortix/Tessuti embrionali/🦴 Ossa · Tessuto osseo\|🦴 Ossa · Tessuto osseo]] | Autosvalutazione |
-| [[Salute Ortix/Tessuti embrionali/🤸 Cartilagini e tendini · Cartilagine\|🤸 Cartilagini e tendini · Cartilagine]] | Autosvalutazione |
-| [[Salute Ortix/Tessuti embrionali/🤸 Cartilagini e tendini · Tendini\|🤸 Cartilagini e tendini · Tendini]] | Autosvalutazione |
-| [[Salute Ortix/Tessuti embrionali/💪 Muscoli · Muscolatura striata\|💪 Muscoli · Muscolatura striata]] | Impotenza e blocco |
+| [[Salute Ortix/🧴 Pelle e seno/🧵 Grasso e connettivo\|🧵 Grasso e connettivo]] | [[Salute Ortix/🧴 Pelle e seno/🧵 Grasso e connettivo#🔴 Tessuto connettivo\|Tessuto connettivo]] · [[Salute Ortix/🧴 Pelle e seno/🧵 Grasso e connettivo#🔴 Tessuto adiposo\|Tessuto adiposo]] |
+| [[Salute Ortix/🦷 Bocca e denti/🦷 Denti\|🦷 Denti]] | [[Salute Ortix/🦷 Bocca e denti/🦷 Denti#🔴 Dentina\|Dentina]] |
+| [[Salute Ortix/🫀 Cuore e circolazione/🩸 Arterie e vene\|🩸 Arterie e vene]] | [[Salute Ortix/🫀 Cuore e circolazione/🩸 Arterie e vene#🔴 Pareti arteriose\|Pareti arteriose]] · [[Salute Ortix/🫀 Cuore e circolazione/🩸 Arterie e vene#🔴 Vene\|Vene]] |
+| [[Salute Ortix/🫀 Cuore e circolazione/🛡️ Linfonodi e vasi linfatici\|🛡️ Linfonodi e vasi linfatici]] | [[Salute Ortix/🫀 Cuore e circolazione/🛡️ Linfonodi e vasi linfatici#🔴 Linfonodi\|Linfonodi]] · [[Salute Ortix/🫀 Cuore e circolazione/🛡️ Linfonodi e vasi linfatici#🔴 Vasi linfatici\|Vasi linfatici]] |
+| [[Salute Ortix/🫀 Cuore e circolazione/🧽 Milza\|🧽 Milza]] | [[Salute Ortix/🫀 Cuore e circolazione/🧽 Milza#🔴 Tessuto della milza\|Tessuto della milza]] |
+| [[Salute Ortix/🎛️ Ghiandole e ormoni/🔋 Surreni\|🔋 Surreni]] | [[Salute Ortix/🎛️ Ghiandole e ormoni/🔋 Surreni#🔴 Corticale\|Corticale]] |
+| [[Salute Ortix/💧 Reni e vie urinarie/🫘 Reni\|🫘 Reni]] | [[Salute Ortix/💧 Reni e vie urinarie/🫘 Reni#🔴 Parenchima renale\|Parenchima renale]] |
+| [[Salute Ortix/🌸 Apparato riproduttivo/🌸 Utero e tube\|🌸 Utero e tube]] | [[Salute Ortix/🌸 Apparato riproduttivo/🌸 Utero e tube#🔴 Muscolatura del collo dell'utero\|Muscolatura del collo dell'utero]] |
+| [[Salute Ortix/🌸 Apparato riproduttivo/🥚 Ovaie\|🥚 Ovaie]] | [[Salute Ortix/🌸 Apparato riproduttivo/🥚 Ovaie#🔴 Tessuto interstiziale\|Tessuto interstiziale]] |
+| [[Salute Ortix/🌸 Apparato riproduttivo/🌱 Testicoli\|🌱 Testicoli]] | [[Salute Ortix/🌸 Apparato riproduttivo/🌱 Testicoli#🔴 Tessuto interstiziale\|Tessuto interstiziale]] |
+| [[Salute Ortix/🦴 Ossa e muscoli/🦴 Ossa\|🦴 Ossa]] | [[Salute Ortix/🦴 Ossa e muscoli/🦴 Ossa#🔴 Tessuto osseo\|Tessuto osseo]] |
+| [[Salute Ortix/🦴 Ossa e muscoli/🤸 Cartilagini e tendini\|🤸 Cartilagini e tendini]] | [[Salute Ortix/🦴 Ossa e muscoli/🤸 Cartilagini e tendini#🔴 Cartilagine\|Cartilagine]] · [[Salute Ortix/🦴 Ossa e muscoli/🤸 Cartilagini e tendini#🔴 Tendini\|Tendini]] |
+| [[Salute Ortix/🦴 Ossa e muscoli/💪 Muscoli\|💪 Muscoli]] | [[Salute Ortix/🦴 Ossa e muscoli/💪 Muscoli#🔴 Muscolatura striata\|Muscolatura striata]] |
 
 ---
 
@@ -71,4 +65,4 @@ L’elenco segue l’indice di Hamer, non l’embriologia.
 
 ---
 
-🔗 _Vedi anche: [[Salute Ortix/🌿 Salute Ortix\|🌿 Salute Ortix]], [[Salute Ortix/Tessuti embrionali/🟡 Endoderma\|🟡 Endoderma]], [[Salute Ortix/Tessuti embrionali/🔵 Ectoderma\|🔵 Ectoderma]]_
+🔗 _Vedi anche: [[Salute Ortix/🌿 Salute Ortix\|🌿 Salute Ortix]], [[Salute Ortix/🧭 Indice degli organi\|🧭 Indice degli organi]], [[Salute Ortix/Tessuti embrionali/🟡 Endoderma\|🟡 Endoderma]], [[Salute Ortix/Tessuti embrionali/🔵 Ectoderma\|🔵 Ectoderma]]_

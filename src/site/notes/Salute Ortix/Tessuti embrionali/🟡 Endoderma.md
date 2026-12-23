@@ -23,48 +23,37 @@ Hamer usa l’immagine del **«boccone»**. Non solo il cibo: anche un’opportu
 
 ---
 
-## 🗂️ Le schede, tessuto per tessuto
+## 🗂️ Organi e tessuti
 
 L’elenco segue l’indice di Hamer, non l’embriologia.
 
-| Scheda | Tema secondo Hamer |
+| Organo | Tessuti |
 |---|---|
-| [[Salute Ortix/Tessuti embrionali/👁️ Occhi · Ghiandola lacrimale (parte acinosa)\|👁️ Occhi · Ghiandola lacrimale (parte acinosa)]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/👂 Orecchie · Orecchio medio\|👂 Orecchie · Orecchio medio]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/👂 Orecchie · Tuba di Eustachio\|👂 Orecchie · Tuba di Eustachio]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/👄 Bocca e gola · Sottomucosa orale\|👄 Bocca e gola · Sottomucosa orale]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/👄 Bocca e gola · Palato\|👄 Bocca e gola · Palato]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/💧 Ghiandole salivari · Parotide e sottolinguali (acini)\|💧 Ghiandole salivari · Parotide e sottolinguali (acini)]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/😮 Tonsille e adenoidi · Tonsille\|😮 Tonsille e adenoidi · Tonsille]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/😮 Tonsille e adenoidi · Adenoidi (rinofaringe)\|😮 Tonsille e adenoidi · Adenoidi (rinofaringe)]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/🦋 Tiroide e paratiroidi · Tiroide (acini)\|🦋 Tiroide e paratiroidi · Tiroide (acini)]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/🦋 Tiroide e paratiroidi · Paratiroidi\|🦋 Tiroide e paratiroidi · Paratiroidi]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/🎛️ Ipofisi · Lobo anteriore, crescita\|🎛️ Ipofisi · Lobo anteriore, crescita]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/🎛️ Ipofisi · Lobo anteriore, nutrimento\|🎛️ Ipofisi · Lobo anteriore, nutrimento]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/🌬️ Bronchi · Cellule caliciformi\|🌬️ Bronchi · Cellule caliciformi]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/🫁 Polmoni · Alveoli\|🫁 Polmoni · Alveoli]] | Paura per l'esistenza |
-| [[Salute Ortix/Tessuti embrionali/🫀 Cuore · Muscolatura liscia del cuore\|🫀 Cuore · Muscolatura liscia del cuore]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/🥄 Esofago · Terzo inferiore\|🥄 Esofago · Terzo inferiore]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/🍽️ Stomaco · Grande curvatura\|🍽️ Stomaco · Grande curvatura]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/🏭 Fegato · Parenchima epatico\|🏭 Fegato · Parenchima epatico]] | Paura per l'esistenza |
-| [[Salute Ortix/Tessuti embrionali/🍬 Pancreas · Parenchima ghiandolare\|🍬 Pancreas · Parenchima ghiandolare]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/🌀 Intestino tenue · Duodeno (escluso il bulbo)\|🌀 Intestino tenue · Duodeno (escluso il bulbo)]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/🌀 Intestino tenue · Digiuno e ileo\|🌀 Intestino tenue · Digiuno e ileo]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/🌀 Intestino tenue · Muscolatura liscia intestinale\|🌀 Intestino tenue · Muscolatura liscia intestinale]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/🧻 Colon e appendice · Colon\|🧻 Colon e appendice · Colon]] | Contrarietà ripugnante |
-| [[Salute Ortix/Tessuti embrionali/🧻 Colon e appendice · Sigma\|🧻 Colon e appendice · Sigma]] | Contrarietà ripugnante |
-| [[Salute Ortix/Tessuti embrionali/🧻 Colon e appendice · Appendice\|🧻 Colon e appendice · Appendice]] | Contrarietà ripugnante |
-| [[Salute Ortix/Tessuti embrionali/🧣 Peritoneo e omento · Grande omento\|🧣 Peritoneo e omento · Grande omento]] | Contrarietà ripugnante |
-| [[Salute Ortix/Tessuti embrionali/🚽 Retto · Sottomucosa del retto superiore\|🚽 Retto · Sottomucosa del retto superiore]] | Contrarietà ripugnante |
-| [[Salute Ortix/Tessuti embrionali/🫘 Reni · Dotti collettori\|🫘 Reni · Dotti collettori]] | Paura per l'esistenza |
-| [[Salute Ortix/Tessuti embrionali/🚰 Vescica e vie urinarie · Sottomucosa (trigono)\|🚰 Vescica e vie urinarie · Sottomucosa (trigono)]] | Contrarietà ripugnante |
-| [[Salute Ortix/Tessuti embrionali/🌸 Utero e tube · Mucosa del corpo dell'utero\|🌸 Utero e tube · Mucosa del corpo dell'utero]] | Contrarietà ripugnante |
-| [[Salute Ortix/Tessuti embrionali/🌸 Utero e tube · Tube di Falloppio\|🌸 Utero e tube · Tube di Falloppio]] | Contrarietà ripugnante |
-| [[Salute Ortix/Tessuti embrionali/🌸 Utero e tube · Muscolatura del corpo dell'utero\|🌸 Utero e tube · Muscolatura del corpo dell'utero]] | Boccone |
-| [[Salute Ortix/Tessuti embrionali/🌷 Vagina · Ghiandole di Bartolini\|🌷 Vagina · Ghiandole di Bartolini]] | Frustrazione sessuale |
-| [[Salute Ortix/Tessuti embrionali/🥚 Ovaie · Cellule germinali, teratoma\|🥚 Ovaie · Cellule germinali, teratoma]] | Perdita |
-| [[Salute Ortix/Tessuti embrionali/♂️ Prostata\|♂️ Prostata]] | Contrarietà ripugnante |
-| [[Salute Ortix/Tessuti embrionali/🌱 Testicoli · Cellule germinali, teratoma\|🌱 Testicoli · Cellule germinali, teratoma]] | Perdita |
+| [[Salute Ortix/🧠 Sistema nervoso e sensi/👁️ Occhi\|👁️ Occhi]] | [[Salute Ortix/🧠 Sistema nervoso e sensi/👁️ Occhi#🟡 Ghiandola lacrimale (parte acinosa)\|Ghiandola lacrimale (parte acinosa)]] |
+| [[Salute Ortix/🧠 Sistema nervoso e sensi/👂 Orecchie\|👂 Orecchie]] | [[Salute Ortix/🧠 Sistema nervoso e sensi/👂 Orecchie#🟡 Orecchio medio\|Orecchio medio]] · [[Salute Ortix/🧠 Sistema nervoso e sensi/👂 Orecchie#🟡 Tuba di Eustachio\|Tuba di Eustachio]] |
+| [[Salute Ortix/🦷 Bocca e denti/👄 Bocca e gola\|👄 Bocca e gola]] | [[Salute Ortix/🦷 Bocca e denti/👄 Bocca e gola#🟡 Sottomucosa orale\|Sottomucosa orale]] · [[Salute Ortix/🦷 Bocca e denti/👄 Bocca e gola#🟡 Palato\|Palato]] |
+| [[Salute Ortix/🦷 Bocca e denti/💧 Ghiandole salivari\|💧 Ghiandole salivari]] | [[Salute Ortix/🦷 Bocca e denti/💧 Ghiandole salivari#🟡 Parotide e sottolinguali (acini)\|Parotide e sottolinguali (acini)]] |
+| [[Salute Ortix/🦷 Bocca e denti/😮 Tonsille e adenoidi\|😮 Tonsille e adenoidi]] | [[Salute Ortix/🦷 Bocca e denti/😮 Tonsille e adenoidi#🟡 Tonsille\|Tonsille]] · [[Salute Ortix/🦷 Bocca e denti/😮 Tonsille e adenoidi#🟡 Adenoidi (rinofaringe)\|Adenoidi (rinofaringe)]] |
+| [[Salute Ortix/🫁 Respiratorio/🌬️ Bronchi\|🌬️ Bronchi]] | [[Salute Ortix/🫁 Respiratorio/🌬️ Bronchi#🟡 Cellule caliciformi\|Cellule caliciformi]] |
+| [[Salute Ortix/🫁 Respiratorio/🫁 Polmoni\|🫁 Polmoni]] | [[Salute Ortix/🫁 Respiratorio/🫁 Polmoni#🟡 Alveoli\|Alveoli]] |
+| [[Salute Ortix/🫀 Cuore e circolazione/🫀 Cuore\|🫀 Cuore]] | [[Salute Ortix/🫀 Cuore e circolazione/🫀 Cuore#🟡 Muscolatura liscia del cuore\|Muscolatura liscia del cuore]] |
+| [[Salute Ortix/🍽️ Digerente/🥄 Esofago\|🥄 Esofago]] | [[Salute Ortix/🍽️ Digerente/🥄 Esofago#🟡 Terzo inferiore\|Terzo inferiore]] |
+| [[Salute Ortix/🍽️ Digerente/🍽️ Stomaco\|🍽️ Stomaco]] | [[Salute Ortix/🍽️ Digerente/🍽️ Stomaco#🟡 Grande curvatura\|Grande curvatura]] |
+| [[Salute Ortix/🍽️ Digerente/🏭 Fegato\|🏭 Fegato]] | [[Salute Ortix/🍽️ Digerente/🏭 Fegato#🟡 Parenchima epatico\|Parenchima epatico]] |
+| [[Salute Ortix/🍽️ Digerente/🍬 Pancreas\|🍬 Pancreas]] | [[Salute Ortix/🍽️ Digerente/🍬 Pancreas#🟡 Parenchima ghiandolare\|Parenchima ghiandolare]] |
+| [[Salute Ortix/🍽️ Digerente/🌀 Intestino tenue\|🌀 Intestino tenue]] | [[Salute Ortix/🍽️ Digerente/🌀 Intestino tenue#🟡 Duodeno (escluso il bulbo)\|Duodeno (escluso il bulbo)]] · [[Salute Ortix/🍽️ Digerente/🌀 Intestino tenue#🟡 Digiuno e ileo\|Digiuno e ileo]] · [[Salute Ortix/🍽️ Digerente/🌀 Intestino tenue#🟡 Muscolatura liscia intestinale\|Muscolatura liscia intestinale]] |
+| [[Salute Ortix/🍽️ Digerente/🧻 Colon e appendice\|🧻 Colon e appendice]] | [[Salute Ortix/🍽️ Digerente/🧻 Colon e appendice#🟡 Colon\|Colon]] · [[Salute Ortix/🍽️ Digerente/🧻 Colon e appendice#🟡 Sigma\|Sigma]] · [[Salute Ortix/🍽️ Digerente/🧻 Colon e appendice#🟡 Appendice\|Appendice]] |
+| [[Salute Ortix/🍽️ Digerente/🚽 Retto\|🚽 Retto]] | [[Salute Ortix/🍽️ Digerente/🚽 Retto#🟡 Sottomucosa del retto superiore\|Sottomucosa del retto superiore]] |
+| [[Salute Ortix/🍽️ Digerente/🧣 Peritoneo e omento\|🧣 Peritoneo e omento]] | [[Salute Ortix/🍽️ Digerente/🧣 Peritoneo e omento#🟡 Grande omento\|Grande omento]] |
+| [[Salute Ortix/🎛️ Ghiandole e ormoni/🎛️ Ipofisi\|🎛️ Ipofisi]] | [[Salute Ortix/🎛️ Ghiandole e ormoni/🎛️ Ipofisi#🟡 Lobo anteriore, crescita\|Lobo anteriore, crescita]] · [[Salute Ortix/🎛️ Ghiandole e ormoni/🎛️ Ipofisi#🟡 Lobo anteriore, nutrimento\|Lobo anteriore, nutrimento]] |
+| [[Salute Ortix/🎛️ Ghiandole e ormoni/🦋 Tiroide e paratiroidi\|🦋 Tiroide e paratiroidi]] | [[Salute Ortix/🎛️ Ghiandole e ormoni/🦋 Tiroide e paratiroidi#🟡 Tiroide (acini)\|Tiroide (acini)]] · [[Salute Ortix/🎛️ Ghiandole e ormoni/🦋 Tiroide e paratiroidi#🟡 Paratiroidi\|Paratiroidi]] |
+| [[Salute Ortix/💧 Reni e vie urinarie/🫘 Reni\|🫘 Reni]] | [[Salute Ortix/💧 Reni e vie urinarie/🫘 Reni#🟡 Dotti collettori\|Dotti collettori]] |
+| [[Salute Ortix/💧 Reni e vie urinarie/🚰 Vescica e vie urinarie\|🚰 Vescica e vie urinarie]] | [[Salute Ortix/💧 Reni e vie urinarie/🚰 Vescica e vie urinarie#🟡 Sottomucosa (trigono)\|Sottomucosa (trigono)]] |
+| [[Salute Ortix/🌸 Apparato riproduttivo/🌸 Utero e tube\|🌸 Utero e tube]] | [[Salute Ortix/🌸 Apparato riproduttivo/🌸 Utero e tube#🟡 Mucosa del corpo dell'utero\|Mucosa del corpo dell'utero]] · [[Salute Ortix/🌸 Apparato riproduttivo/🌸 Utero e tube#🟡 Tube di Falloppio\|Tube di Falloppio]] · [[Salute Ortix/🌸 Apparato riproduttivo/🌸 Utero e tube#🟡 Muscolatura del corpo dell'utero\|Muscolatura del corpo dell'utero]] |
+| [[Salute Ortix/🌸 Apparato riproduttivo/🥚 Ovaie\|🥚 Ovaie]] | [[Salute Ortix/🌸 Apparato riproduttivo/🥚 Ovaie#🟡 Cellule germinali, teratoma\|Cellule germinali, teratoma]] |
+| [[Salute Ortix/🌸 Apparato riproduttivo/🌷 Vagina\|🌷 Vagina]] | [[Salute Ortix/🌸 Apparato riproduttivo/🌷 Vagina#🟡 Ghiandole di Bartolini\|Ghiandole di Bartolini]] |
+| [[Salute Ortix/🌸 Apparato riproduttivo/♂️ Prostata\|♂️ Prostata]] | [[Salute Ortix/🌸 Apparato riproduttivo/♂️ Prostata#🟡 Tessuto della prostata\|Tessuto della prostata]] |
+| [[Salute Ortix/🌸 Apparato riproduttivo/🌱 Testicoli\|🌱 Testicoli]] | [[Salute Ortix/🌸 Apparato riproduttivo/🌱 Testicoli#🟡 Cellule germinali, teratoma\|Cellule germinali, teratoma]] |
 
 ---
 
@@ -75,4 +64,4 @@ L’elenco segue l’indice di Hamer, non l’embriologia.
 
 ---
 
-🔗 _Vedi anche: [[Salute Ortix/🌿 Salute Ortix\|🌿 Salute Ortix]], [[Salute Ortix/Tessuti embrionali/🔴 Mesoderma\|🔴 Mesoderma]], [[Salute Ortix/Tessuti embrionali/🔵 Ectoderma\|🔵 Ectoderma]]_
+🔗 _Vedi anche: [[Salute Ortix/🌿 Salute Ortix\|🌿 Salute Ortix]], [[Salute Ortix/🧭 Indice degli organi\|🧭 Indice degli organi]], [[Salute Ortix/Tessuti embrionali/🔴 Mesoderma\|🔴 Mesoderma]], [[Salute Ortix/Tessuti embrionali/🔵 Ectoderma\|🔵 Ectoderma]]_

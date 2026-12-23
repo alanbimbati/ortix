@@ -51,4 +51,4 @@ Questa differenza, da sola, **non rivela** un trauma, un’anomalia ormonale o u
 
 ---
 
-🔗 _Vedi anche: [[Salute Ortix/🌿 Salute Ortix\|🌿 Salute Ortix]], [[Salute Ortix/Tessuti embrionali/🫀 Cuore · Vene coronarie\|🫀 Cuore · Vene coronarie]], [[Salute Ortix/Tessuti embrionali/🌷 Vagina · Mucosa vaginale\|🌷 Vagina · Mucosa vaginale]], [[Salute Ortix/Tessuti embrionali/🌷 Vagina · Ghiandole di Bartolini\|🌷 Vagina · Ghiandole di Bartolini]]_
+🔗 _Vedi anche: [[Salute Ortix/🌿 Salute Ortix\|🌿 Salute Ortix]], [[Salute Ortix/🫀 Cuore e circolazione/🫀 Cuore\|🫀 Cuore]], [[Salute Ortix/🌸 Apparato riproduttivo/🌷 Vagina\|🌷 Vagina]]_
