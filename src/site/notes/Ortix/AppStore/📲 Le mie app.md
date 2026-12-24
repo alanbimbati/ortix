@@ -19,6 +19,6 @@ L'elenco si aggiorna da solo: quando pubblico una nuova app su Zapstore, compare
 - **Salute Ortix**: atlante offline di anatomia e lettura critica delle tesi di Hamer.
 - **Libreria Ortix**: la mia biblioteca di ebook, che riparte dalla stessa pagina su ogni dispositivo ([codice e APK](https://github.com/alanbimbati/libreria-ortix)).
 - **Bilancio Ortix**: il bilancio personale costruito sulla piramide dei fondi, in euro e bitcoin.
-- [[Ortix/Musica/🎧 Ortix Scrobbler\|🎧 Ortix Scrobbler]]: il diario della musica che ascolti, senza account e sincronizzato con Syncthing. Prima versione, non ancora provata su un telefono vero ([codice e APK](https://github.com/alanbimbati/ortix-scrobbler), in arrivo su Zapstore).
+- [[Ortix/Musica/🎧 Ortix Scrobbler\|🎧 Ortix Scrobbler]]: il diario della musica che ascolti, senza account e sincronizzato con Syncthing. Prima versione, non ancora provata su un telefono vero ([codice e APK](https://github.com/alanbimbati/ortix-scrobbler), [Zapstore](https://zapstore.dev/apps/dev.ortix.scrobbler)).
 
 Se preferisci uno store solo per app open source senza Nostr, guarda anche [[Ortix/AppStore/📦 F-Droid\|📦 F-Droid]].

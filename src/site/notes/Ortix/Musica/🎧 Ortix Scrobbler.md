@@ -11,7 +11,7 @@ Fare *scrobbling* vuol dire tenere un diario di quello che ascolti: brano, artis
 
 > **Prima versione, non ancora provata su un telefono vero.** Finora l'ho provata su un emulatore Android e su Linux.
 
-Codice e APK sono su [GitHub](https://github.com/alanbimbati/ortix-scrobbler) ([scarica la 1.0](https://github.com/alanbimbati/ortix-scrobbler/releases/tag/v1.0)).
+Si installa da [Zapstore](https://zapstore.dev/apps/dev.ortix.scrobbler). Codice e APK sono su [GitHub](https://github.com/alanbimbati/ortix-scrobbler) ([scarica la 1.0](https://github.com/alanbimbati/ortix-scrobbler/releases/tag/v1.0)).
 
 ## 💡 Cosa cambia
 
